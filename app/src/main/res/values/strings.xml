@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BukuHarga</string>
+    <string name="qs_tile_label">Riset Harga</string>
+    <string name="notif_channel_research_name">Mode Riset Layar</string>
+    <string name="notif_channel_research_desc">Kontrol aktif untuk menangkap dan menganalisis screenshot Facebook langsung ke BukuHarga.</string>
+    <string name="notif_channel_review_name">Hasil Analisis AI</string>
+    <string name="notif_channel_review_desc">Pemberitahuan saat hasil pembacaan harga siap ditinjau di Kotak Masuk.</string>
+    <string name="notif_research_title">Mode Riset BukuHarga Aktif</string>
+    <string name="notif_research_body_default">Ketuk Tangkap &amp; Analisis saat melihat postingan atau komentar harga HP.</string>
+    <string name="notif_action_capture">Tangkap &amp; Analisis</string>
+    <string name="notif_action_stop">Matikan</string>
+    <string name="tab_ledger">Buku Harga</string>
+    <string name="tab_review">Tinjauan</string>
+    <string name="tab_check">Cek Tawar</string>
+</resources>

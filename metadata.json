@@ -1,0 +1,6 @@
+{
+  "name": "BukuHarga",
+  "description": "Buku pencatat harga pasar HP bekas lokal dengan Mode Riset ON/OFF, brankas screenshot privat, dan pemindai harga AI yang memisahkan postingan utama dari komentar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
